@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff0f6">
+<title>A little New Year magic for you 💗</title>
+<style>
+:root{--pink:#ff7fa8;--deep:#9d5477;--cream:#fffaf7;--lav:#eee8ff;--ink:#62465a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"Trebuchet MS",system-ui,sans-serif;color:var(--ink);background:linear-gradient(145deg,#fff0f5,#f4efff 55%,#fff8e9);overflow-x:hidden}
+button{font:inherit;cursor:pointer;border:0}
+.float{position:fixed;z-index:0;pointer-events:none;opacity:.55;animation:drift 9s ease-in-out infinite}
+@keyframes drift{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-28px) rotate(12deg)}}
+.wrap{position:relative;z-index:1;max-width:760px;margin:auto;padding:22px 17px 60px}
+.hero{min-height:85vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative}
+.pill{display:inline-block;background:#fff9;border:1px solid #fff;padding:9px 16px;border-radius:99px;font-size:12px;letter-spacing:1.4px;color:#a85e80;box-shadow:0 5px 20px #d98da522}
+h1{font-family:Georgia,serif;font-size:clamp(42px,10vw,76px);line-height:1.02;margin:22px 0 12px;color:#b95f83;font-weight:normal}
+.subtitle{font-size:16px;max-width:430px;line-height:1.7;margin:0 auto 24px}
+.hero-art{display:flex;gap:12px;align-items:end;justify-content:center;margin:16px 0 26px}
+.char{width:120px;height:128px;border-radius:28px;background:#fff9;box-shadow:0 12px 28px #a65b7c20;display:flex;flex-direction:column;align-items:center;justify-content:center;animation:bob 2.6s ease-in-out infinite;border:2px solid #fff}
+.char:nth-child(2){animation-delay:.5s;background:#fff8e8}
+.char .face{font-size:56px;line-height:1.1}.char small{font-weight:bold;color:#a45d7b;margin-top:7px}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-12px) rotate(2deg)}}
+.cta{background:linear-gradient(100deg,#ff83a9,#c38bdb);color:white;padding:14px 23px;border-radius:99px;box-shadow:0 9px 20px #c47ca944;font-weight:bold}
+section{margin:24px 0;padding:27px 22px;border:1px solid #fff;background:#ffffffb8;border-radius:28px;box-shadow:0 12px 35px #956e8b12;backdrop-filter:blur(8px)}
+.kicker{text-transform:uppercase;letter-spacing:2px;font-size:11px;color:#c07899;font-weight:bold}
+h2{font:normal 30px Georgia,serif;color:#a95f80;margin:9px 0 14px}
+p{line-height:1.8;margin:10px 0;font-size:15px}
+.note{background:#fff8ef;border-radius:20px;padding:20px;border:1px dashed #edb8c9}
+.note p{font-family:Georgia,serif;font-size:16px;color:#6f5061}
+.sticker{display:inline-block;background:#f8e9ff;border-radius:14px;padding:8px 12px;margin:4px;font-size:13px}
+.reveal{display:none;margin-top:15px;padding:16px;border-radius:18px;background:#fff1f6;line-height:1.7}
+.reveal.show{display:block;animation:pop .45s ease}
+@keyframes pop{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:scale(1)}}
+.bigheart{font-size:38px;animation:beat 1.1s infinite;display:inline-block}
+@keyframes beat{50%{transform:scale(1.2)}}
+.footer{text-align:center;padding:30px 10px 10px;font-family:Georgia,serif;color:#a45d7b}
+.spark{position:fixed;pointer-events:none;z-index:5;font-size:20px;animation:rise 2.4s ease-out forwards}
+@keyframes rise{to{transform:translateY(-180px) rotate(220deg);opacity:0}}
+@media(max-width:430px){section{padding:23px 18px}.char{width:108px;height:118px}.subtitle{font-size:15px}}
+</style>
+</head>
+<body>
+<div class="float" style="top:9%;left:6%;font-size:27px">♡</div><div class="float" style="top:23%;right:7%;font-size:24px;animation-delay:1s">✦</div><div class="float" style="top:58%;left:4%;font-size:22px;animation-delay:2s">୨୧</div><div class="float" style="top:78%;right:5%;font-size:26px;animation-delay:3s">♡</div>
+<main class="wrap">
+ <header class="hero">
+  <span class="pill">A VERY IMPORTANT MESSAGE FOR ONE VERY CUTE HUMAN</span>
+  <h1>Happy New<br>Year, Indu! ✨</h1>
+  <p class="subtitle">A tiny little corner of the internet, made with a ridiculously big amount of affection. Open it slowly, okay? 💗</p>
+  <div class="hero-art">
+   <div class="char"><span class="face">🥸</span><small>Shin-chan energy</small></div>
+   <div class="char"><span class="face">🦸🏽‍♂️</span><small>Bheem-level cutie</small></div>
+  </div>
+  <button class="cta" onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'});sprinkle()">Tap to open your surprise ♡</button>
+ </header>
+ <section>
+  <div class="kicker">Before anything else</div><h2>First, a little reminder…</h2>
+  <p>You don't have to be doing a hundred things, smiling all the time, or pretending you're okay. Especially when you've been unwell. Please rest, take care of yourself and get better at your own pace. I wish I could be a little closer right now, bring you something nice and annoy you in person until you smile. 🥺</p>
+  <div class="sticker">☕ virtual coffee</div><div class="sticker">🧸 one warm hug</div><div class="sticker">🌷 unlimited care</div>
+ </section>
+ <section id="letter">
+  <div class="kicker">A letter from me to you</div><h2>Okay, now the real thing…</h2>
+  <div class="note">
+   <p>Honestly, I never thought my 2026 would end like this.</p>
+   <p>I might have started this year with someone else in my life, but I'm ending it with one of the best things that could have happened to me — <b>you.</b></p>
+   <p>I used to think the kind of person I was hoping to meet existed only in my imagination. Like, maybe my expectations were just AI-generated nonsense. And then, somehow, you hopped into my life. We started talking, and talking… and I probably flooded your phone with messages more times than I should admit. 😭</p>
+   <p>Then we met. We got to hug. And suddenly, this person who once felt like a beautiful possibility became someone real, someone I could sit with, laugh with and genuinely look forward to seeing.</p>
+   <p>You are not just a friend I had always asked for. You're someone who feels so right to have around. I don't know how to explain it without sounding filmy, but you have this way of making ordinary moments feel special. You call me off guard, you drive me crazy, and you probably don't even realise how lovable and adorable you are as a person.</p>
+   <p>Sometimes I catch myself wishing we lived a little closer. Maybe you could have stayed around here a little longer, or I could have been closer to your college. I know it sounds silly, but imagine having you nearby more often — random plans, pointless conversations, food breaks, teasing each other and being our usual chaotic selves. I genuinely don't think we'd ever run out of things to do. We're pretty cool dudes, aren't we? 😂</p>
+   <p>We're a little like <i>Rab Ne Bana Di Jodi</i> in our own weird way. Different little details, similar madness, and somehow a very comfortable kind of togetherness.</p>
+   <p>I don't know exactly how much comfort I've managed to give you, or what place I hold in your life. But I want you to know that your presence means a lot to me. I'm grateful that we found each other at this particular point in life, when I had almost stopped believing that the kind of connection I wanted could actually happen.</p>
+   <p>So here's to more conversations, more laughter, more hugs, more silly memories, and hopefully many more days when we get to spend time together. No pressure to make every day perfect. Just keep being you.</p>
+   <p><b>Happy New Year, Indu. I'm really, really glad you're here. ❤️</b></p>
+  </div>
+ </section>
+ <section style="text-align:center">
+  <div class="kicker">A very serious announcement</div><h2>One last thing. 😤</h2>
+  <p>In the coming year, I officially appoint myself as your personal hype-man, snack-reminder department, emergency listener and professional irritator.</p>
+  <p>And regarding that ex situation… don't worry. We'll handle it together. I'll bring the uppercut; you bring the dramatic background music. 🥊😂</p>
+  <button class="cta" onclick="document.getElementById('secret').classList.toggle('show');sprinkle()">There's a tiny secret here 👀</button>
+  <div class="reveal" id="secret">Plot twist: the actual New Year's resolution is to see you smile more, worry a little less, get properly healthy, and collect a ridiculous number of memories together. Also, I reserve the right to annoy you forever. 💞</div>
+ </section>
+ <section style="text-align:center">
+  <div class="bigheart">💗</div><h2>Here's to us, in whatever beautiful way life unfolds.</h2>
+  <p>Take care of yourself, little troublemaker. Get well soon. The world can wait a little — your health comes first.</p>
+  <p><b>With lots of affection,<br>Ankan ♡</b></p>
+ </section>
+ <div class="footer">Made with a silly smile, a full heart & a little too much CSS. ✨<br><small>31 December 2026 · A little gift just for you</small></div>
+</main>
+<script>
+function sprinkle(){const icons=['💗','✨','🌸','♡','⭐','🎀'];for(let i=0;i<24;i++){let s=document.createElement('span');s.className='spark';s.textContent=icons[Math.floor(Math.random()*icons.length)];s.style.left=Math.random()*100+'vw';s.style.top=(55+Math.random()*35)+'vh';s.style.animationDelay=Math.random()*.5+'s';document.body.appendChild(s);setTimeout(()=>s.remove(),3000)}}
+setTimeout(sprinkle,700);
+</script>
+</body></html>
